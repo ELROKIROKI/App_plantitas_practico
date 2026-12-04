@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.GreenTrack" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_primario</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+
+    <style name="Etiqueta">
+        <item name="android:textColor">@color/verde_oscuro</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Chip">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

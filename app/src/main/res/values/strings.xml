@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">GreenTrack</string>
+    <string name="add_planta">Añadir planta</string>
+    <string name="nueva_planta">Nueva planta</string>
+    <string name="detalle_planta">Detalle de la planta</string>
+    <string name="imagen_de_planta">Imagen de la planta</string>
+    <string name="ayuda_imagen">Elige una ilustración. Si no seleccionas ninguna, se usará la imagen genérica.</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="nombre">Nombre</string>
+    <string name="ubicacion">Ubicación (salón, balcón…)</string>
+    <string name="notas_opcional">Notas (opcional)</string>
+    <string name="titulo_ultimo_riego">Último riego</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="seleccionar_hora">Seleccionar hora</string>
+    <string name="fecha_elegida">Fecha: %1$s</string>
+    <string name="hora_elegida">Hora: %1$s</string>
+    <string name="guardar_planta">Guardar planta</string>
+    <string name="campo_obligatorio">Campo obligatorio</string>
+    <string name="falta_fecha_hora">Selecciona la fecha y la hora del último riego</string>
+    <string name="ultimo_riego">Último riego: %1$s</string>
+    <string name="saludable">Saludable</string>
+    <string name="necesita_atencion">Necesita atención</string>
+    <string name="notas">Notas</string>
+    <string name="sin_notas">Sin notas</string>
+    <string name="estado_salud">Estado de salud</string>
+    <string name="marcar_atencion">Marcar como necesita atención</string>
+    <string name="marcar_saludable">Marcar como saludable</string>
+    <string name="ayuda_guardar">Pulsa «Guardar cambios» para aplicar el estado.</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+
+    <string-array name="imagenes_planta">
+        <item>Imagen genérica</item>
+        <item>Monstera</item>
+        <item>Sansevieria</item>
+        <item>Pothos</item>
+        <item>Ficus</item>
+        <item>Cactus</item>
+    </string-array>
+</resources>
